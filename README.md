@@ -15,7 +15,7 @@ The goal of this project is to mirror a real-world production setup—removing s
 
 ## 2. Architecture & Network Topology
 
-![CyberArk PAS Home Lab Architecture](./screenshots/00-architecture-diagram.jpg)
+![CyberArk PAS Home Lab Architecture](./00-architecture-diagram.jpg)
 
 ### Network Segmentation & Communication Flow
 The lab is divided into three isolated VirtualBox subnets to protect the Digital Vault from domain-level lateral movement:
