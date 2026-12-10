@@ -1,9 +1,9 @@
 # CyberArk PAS / PAM Core Home Lab
 
 ## 1. Executive Summary
-This repository documents the end-to-end architecture, hardening, deployment, and administration of a self-hosted **CyberArk Privileged Access Security (PAS)** environment built in Oracle VirtualBox.
+I built and documented this self-hosted **CyberArk Privileged Access Security (PAS)** lab in Oracle VirtualBox to get hands-on experience designing, hardening, and managing an enterprise PAM environment from scratch.
 
-The lab replicates an enterprise Privileged Access Management (PAM) deployment designed to eliminate standing administrative privileges, automate credential rotation, and isolate and record privileged RDP and SSH sessions across Windows and Linux servers.
+The goal of this project is to mirror a real-world production setup—removing standing admin privileges, automating password rotation, and isolating and recording privileged RDP and SSH sessions across both Windows and Linux servers.
 
 ### Core Capabilities Implemented
 * **Core PAM Infrastructure:** Digital Vault (`VAULT01`), Password Vault Web Access (`PVWA`), Central Policy Manager (`CPM`), and Privileged Session Manager (`PSM`).
@@ -15,7 +15,7 @@ The lab replicates an enterprise Privileged Access Management (PAM) deployment d
 
 ## 2. Architecture & Network Topology
 
-![CyberArk PAS Home Lab Architecture](./screenshots/00-architecture-diagram.png)
+![CyberArk PAS Home Lab Architecture](./screenshots/00-architecture-diagram.svg)
 
 ### Network Segmentation & Communication Flow
 The lab is divided into three isolated VirtualBox subnets to protect the Digital Vault from domain-level lateral movement:
