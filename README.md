@@ -61,7 +61,7 @@ The lab is divided into three isolated VirtualBox subnets to protect the Digital
 ## 6. Proof of Execution
 
 ### PVWA System Health — All Core Components Online
-![PVWA System Health](./PVWA System Health.png)
+![PVWA System Health](./PVWA-System-Health.png)
 *Verified Digital Vault (`10.0.0.20`), CPM, and PSM services reporting active connections in PVWA Administration.*
 
 ### Automated Password Rotation via CPM
