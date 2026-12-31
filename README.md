@@ -65,8 +65,8 @@ The lab is divided into three isolated VirtualBox subnets to protect the Digital
 *Verified Digital Vault (`10.0.0.20`), CPM, and PSM services reporting active connections in PVWA Administration.*
 
 ### Automated Password Rotation via CPM
-![CPM Password Rotation](./screenshots/02-cpm-rotation-verified.png)
-*CPM successfully rotated and verified the local `Administrator` credential on `WIN-TARGET01` (`10.0.10.20`).*
+![CPM Password Rotation](./cpm-rotation-verified.png)
+*CPM successfully rotated and verified the Domian `Admin02` credential on `cyberlab.local`.*
 
 ### Isolated RDP Session & Video Recording via PSM
 ![PSM Session Monitoring](./screenshots/03-psm-session-recording.png)
