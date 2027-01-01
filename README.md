@@ -51,10 +51,10 @@ The lab is divided into three isolated VirtualBox subnets to protect the Digital
 ---
 
 ## 5. Build Guides & Milestone Progress
-* [x] [`docs/01-Infrastructure-Setup.md`](./01-Infrastructure-Setup.md) — VirtualBox Host-Only subnets, AD/DNS/CA setup, service accounts, and clean VM snapshots.
-* [x] [`docs/02-Core-Deployment.md`](./docs/02-Core-Deployment.md) — Vault installation, firewall verification, and PVWA/CPM/PSM deployment.
-* [x] [`docs/03-Onboarding-Workflows.md`](./docs/03-Onboarding-Workflows.md) — Safe RBAC setup, Platform policy configuration, account onboarding, password rotation, and PSM session recording.
-* [x] [`docs/04-Troubleshooting-Log.md`](./docs/04-Troubleshooting-Log.md) — Root-cause analysis for IIS certificate bindings, WinRM rotation errors, and PSM shadow user permissions.
+* [x] [`01-Infrastructure-Setup.md`](./01-Infrastructure-Setup.md) — VirtualBox Host-Only subnets, AD/DNS/CA setup, service accounts, and clean VM snapshots.
+* [x] [`02-Core-Deployment.md`](./docs/02-Core-Deployment.md) — Vault installation, firewall verification, and PVWA/CPM/PSM deployment.
+* [x] [`03-Onboarding-Workflows.md`](./docs/03-Onboarding-Workflows.md) — Safe RBAC setup, Platform policy configuration, account onboarding, password rotation, and PSM session recording.
+* [x] [`04-Troubleshooting-Log.md`](./docs/04-Troubleshooting-Log.md) — Root-cause analysis for IIS certificate bindings, WinRM rotation errors, and PSM shadow user permissions.
 
 ---
 
