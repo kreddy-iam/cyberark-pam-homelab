@@ -26,7 +26,7 @@ Set up the foundational single-subnet virtual network, identity services, DNS re
 | `VAULT01` | CyberArk Digital Vault | `10.0.0.20` | `WORKGROUP` |
 | `COMP01` | PVWA, CPM, PSM, CP/CCP | `10.0.0.30` | `cyberlab.local` |
 | `WIN-TARGET01` | Managed Windows Server | `10.0.0.40` | `cyberlab.local` |
-| `LNX-TARGET01` | Managed Linux Endpoint | `10.0.0.50` | Standalone |
+| `LNX-TARGET01` | Managed Linux Endpoint | `10.0.0.27` | Standalone |
 
 ### Network Reachability Check
 ```powershell
