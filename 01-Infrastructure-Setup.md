@@ -24,11 +24,11 @@ Set up the foundational single-subnet virtual network, identity services, DNS re
 | :--- | :--- | :--- | :--- |
 | `DC01` | Active Directory, DNS, Root CA | `10.0.0.10` | `cyberlab.local` (DC) |
 | `VAULT01` | CyberArk Digital Vault | `10.0.0.20` | `WORKGROUP` |
-| `COMP01` | PVWA, CPM, PSM, CP/CCP | `10.0.0.30` | `cyberlab.local` |
+| `COMP01` | PVWA, CPM, PSM | `10.0.0.30` | `cyberlab.local` |
 | `WIN-TARGET01` | Managed Windows Server | `10.0.0.40` | `cyberlab.local` |
 | `LNX-TARGET01` | Managed Linux Endpoint | `10.0.0.27` | Standalone |
 
 ### Network Reachability Check
 ```powershell
 # Run from COMP01 (10.0.0.30) to verify reachability across lab hosts
-Test-Connection -ComputerName 10.0.0.10,10.0.0.20,10.0.0.40,10.0.0.50 -Count 1
+Test-Connection -ComputerName 10.0.0.10,10.0.0.20,10.0.0.40,10.0.0.27 -Count 1
