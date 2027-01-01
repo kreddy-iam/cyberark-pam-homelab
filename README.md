@@ -69,7 +69,7 @@ The lab is divided into three isolated VirtualBox subnets to protect the Digital
 *CPM successfully rotated and verified the Domian `Admin02` credential on `cyberlab.local`.*
 
 ### Isolated RDP Session & Video Recording via PSM
-![PSM Session Monitoring](./psm-session-recording.png)
+![PSM Session Monitoring](./PSM-session-recording.png)
 *PSM brokered session logged in PVWA Monitoring with full audit trail and video playback.*
 
 ---
