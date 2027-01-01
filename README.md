@@ -34,17 +34,17 @@ The lab is divided into three isolated VirtualBox subnets to protect the Digital
 
 | Hostname | Role / Installed Components | OS Version | vCPU | RAM | Storage | IP Address | Domain Status |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `DC01` | Active Directory, DNS, Root CA | Windows Server 2022 | 2 | 2.0 GB | 60 GB | `10.0.10.10` | `cyberlab.local` (DC) |
-| `VAULT01` | CyberArk Digital Vault | Windows Server 2019 | 2 | 3.0 GB | 80 GB | `10.0.30.10` | Workgroup (Hardened) |
-| `COMP01` | PVWA, CPM, PSM | Windows Server 2022 | 4 | 5.0 GB | 100 GB | `10.0.20.10` | `cyberlab.local` |
-| `WIN-TARGET01` | Managed Windows Server | Windows Server 2022 | 1 | 1.5 GB | 45 GB | `10.0.10.20` | `cyberlab.local` |
-| `LNX-TARGET01` | Managed Linux Endpoint | Ubuntu Server 22.04 | 1 | 1.0 GB | 25 GB | `10.0.10.30` | Standalone / SSSD |
+| `DC01` | Active Directory, DNS, Root CA | Windows Server 2022 | 2 | 2.0 GB | 60 GB | `10.0.0.10` | `cyberlab.local` (DC) |
+| `VAULT01` | CyberArk Digital Vault | Windows Server 2019 | 2 | 3.0 GB | 80 GB | `10.0.0.20` | Workgroup (Hardened) |
+| `COMP01` | PVWA, CPM, PSM | Windows Server 2022 | 4 | 5.0 GB | 100 GB | `10.0.0.30` | `cyberlab.local` |
+| `WIN-TARGET01` | Managed Windows Server | Windows Server 2022 | 1 | 1.5 GB | 45 GB | `10.0.0.40` | `cyberlab.local` |
+| `LNX-TARGET01` | Managed Linux Endpoint | Ubuntu Server 22.04 | 1 | 1.0 GB | 25 GB | `10.0.0.27` | Standalone / SSSD |
 
 ---
 
 ## 4. Security Hardening & Design Decisions
 * **Off-Domain Digital Vault:** `VAULT01` remains in a standalone Windows Workgroup outside `cyberlab.local`. Even if Domain Admin is compromised on `DC01`, attackers cannot authenticate to the Vault OS using domain credentials.
-* **Strict Host-Based Firewall:** The CyberArk Vault installer hardened Windows Firewall rules on `VAULT01` to permit inbound traffic strictly on `TCP 1858` from `COMP01` (`10.0.20.10`).
+* **Strict Host-Based Firewall:** The CyberArk Vault installer hardened Windows Firewall rules on `VAULT01` to permit inbound traffic strictly on `TCP 1858` from `COMP01` (`10.0.0.30`).
 * **Dedicated Service Identities:** Separated `CPM_User`, `PSMConnect`, `PSMAdminConnect`, and `PVWAAppUser` accounts to enforce least privilege across component services.
 * **Internal PKI / TLS Trust:** Deployed Active Directory Certificate Services (`AD CS`) on `DC01` to issue trusted server certificates for IIS on `COMP01`, preventing self-signed TLS failures during PVWA login.
 
